@@ -9,7 +9,7 @@ List component will render the list of items. It will call SingleListItem for ev
 
 
 # **3.**
-import React, { useState, useEffect, memo } from 'react'
+`import React, { useState, useEffect, memo } from 'react'
 import PropTypes from 'prop-types'
 
 // Single List Item
@@ -65,5 +65,5 @@ WrappedListComponent.defaultProps = {
 
 const List = memo(WrappedListComponent)
 
-export default List
+export default List`
 
